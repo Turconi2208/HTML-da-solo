@@ -72,5 +72,87 @@ h1{
 
 .bottone:active {       /*Per fare effetto click*/
   transform: scale(0.95);
+
+
+}
+.timeline {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 20px;
+
+  position: relative;
 }
 
+/* linea orizzontale */
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 60px;
+  left: 5%;
+  right: 5%;
+  height: 4px;
+  background: white;
+  opacity: 0.6;
+  border-radius: 10px;
+}
+
+/* ogni blocco giorno */
+.giorno {
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  width: 220px;
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  position: relative;
+
+  transition: 0.3s;
+}
+
+/* pallino sopra la linea */
+.giorno::before {
+  content: '';
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: 18px;
+  height: 18px;
+  background: rgb(46, 63, 216);
+  border: 3px solid white;
+  border-radius: 50%;
+}
+
+/* hover */
+.giorno:hover {
+  transform: translateY(-8px);
+}
+
+/* titolo */
+.giorno h3 {
+  font-size: 16px;
+  color: rgb(46, 63, 216);
+  text-align: center;
+}
+
+/* lista */
+.giorno ul {
+  margin-top: 10px;
+  padding-left: 18px;
+}
+
+.giorno li {
+  font-size: 14px;
+  padding: 4px 0;
+  color: #333;
+}
+
+.semana{
+  font-size:100px;
+}
