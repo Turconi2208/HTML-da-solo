@@ -1,0 +1,76 @@
+body.diario-di-bordo {
+  background: linear-gradient(to right,rgb(93, 202, 245),rgb(46, 63, 216));
+  font-family: 'Noto sans';
+}
+body.pagina-iniziale{
+  margin-top: 100px;
+  background: linear-gradient(to right,rgb(93, 202, 245),rgb(46, 63, 216));
+  font-family: 'Noto sans';
+  text-align:center;
+  
+}
+
+h1{
+    text-align: center;
+    color:white;
+}
+
+.home {
+  font-size: 70px;
+}
+
+
+.box{
+
+  width: 370px;
+  height: 400px;
+  background: rgb(255, 255, 255);
+  border-radius: 30px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+   flex-direction: column;
+  align-items: center;     
+  justify-content: flex-start; 
+
+  gap:80px;
+}
+
+.titoletto{
+  font-size: 40px;
+  color:green;
+  display: inline-block;
+  justify-content:center;
+  margin-top: 100px;
+}
+
+.Scritta{
+   display: inline-block;
+  margin-top: 100px;
+}
+
+
+.bottone {
+  display: inline-block;
+  padding: 20px 32px;
+
+  background: linear-gradient(135deg, rgb(93, 202, 245),rgb(46, 63, 216));
+  color: white;
+
+  border: none;         /*Per togliere i bordi*/
+  border-radius: 12px;  /*Per smussare i bordi*/
+
+  font-size: 16px;
+  font-weight: bold;
+  
+  cursor: pointer;      /*Per far comparire la manina*/
+  
+
+}
+
+.bottone:active {       /*Per fare effetto click*/
+  transform: scale(0.95);
+}
+
